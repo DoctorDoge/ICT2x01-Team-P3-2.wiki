@@ -2,7 +2,7 @@
 # Our Project is called Robo-Sensei!!!
 
 ## Introduction
-Robo-Sensei is a project that aims to educate users on critical problem solving and computational thinking skills using a robotic car with customizable controls on the web platform.
+Robo sensei is a project that aims to teach logic-based programming skills to the younger generation. Through the web based application coupled together with our robot, we want to integrate scratch based block programming combined with a gamified system that would give the user a more meaningful learning experience through a series of games and challenges.
 
 
 ## Goal
